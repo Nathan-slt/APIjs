@@ -1,0 +1,44 @@
+body {
+    font-family: sans-serif;
+    background-color: rgb(219, 255, 243);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    height: 60vh;           
+}
+
+h1 {
+    font-size: 4rem;
+    text-shadow: 0 0 10px rgb(0, 0, 0, 0.4);
+}
+
+input {
+    font-size: 1rem;
+    width: 225px;
+}
+
+button {
+    margin: 20px;
+    background-color: rgb(1, 97, 68);
+    color: aliceblue;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 7px;
+}
+
+#resultado {
+    background-color: aliceblue;
+    border: 3px solid black;
+    border-radius: 20px;
+    height: fit-content;
+    width: auto;
+    padding: 5px;
+}
+
+p {
+    color: rgb(1, 97, 68);
+    font-size: 2rem;
+    font-weight: 600;
+}

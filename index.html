@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultando API</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Buscador de CEP</h1>
+    <input type="text" id="cep" placeholder="Digite o CEP (apenas números)">
+    <button id="btn-buscar">Buscar cep</button>
+    <div id="resultado" style="display: none;">
+        <p>Rua: <span id="logradouro"></span></p>
+        <p>Bairro: <span id="bairro"></span></p>
+        <p>Cidade: <span id="cidade"></span></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
